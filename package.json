@@ -1,0 +1,11 @@
+{
+  "name": "typing-fight",
+  "private": true,
+  "scripts": {
+    "dev": "node dev.mjs",
+    "dev:web": "npm --prefix apps/web run dev",
+    "dev:server": "npm --prefix apps/server run dev",
+    "build": "npm --prefix apps/web run build",
+    "preview": "npm --prefix apps/web run preview"
+  }
+}

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 338" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bentoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a273e"/>
+      <stop offset="100%" stop-color="#101829"/>
+    </linearGradient>
+    <style>
+      .font-title { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+      .font-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1000" height="338" rx="16" fill="url(#bentoBg)" stroke="#334155" stroke-width="1.2"/>
+  
+  <g transform="translate(20, 20)">
+    <rect x="0" y="3" width="310" height="142" rx="13" fill="#090f1d"/>
+    <rect x="0" y="0" width="310" height="140" rx="12" fill="#141e30" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="0" y="0" width="310" height="4" rx="2" fill="#38bdf8"/>
+    <rect x="16" y="16" width="84" height="20" rx="5" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="58" y="29.5" text-anchor="middle" class="font-mono" font-size="9.5" font-weight="800" fill="#38bdf8">ENGINE 01</text>
+    <text x="294" y="29.5" text-anchor="end" class="font-mono" font-size="9.5" font-weight="700" fill="#94a3b8">60-144Hz SILKY</text>
+    <text x="16" y="64" class="font-title" font-size="17" font-weight="800" fill="#f8fafc">Smooth Glide Caret</text>
+    <text x="16" y="90" class="font-mono" font-size="10.8" fill="#cbd5e1">Frame-rate independent rAF decay</text>
+    <text x="16" y="110" class="font-mono" font-size="10.8" fill="#94a3b8">alpha = 1 - e^(-28*dt) + v-memo</text>
+    <line x1="16" y1="124" x2="294" y2="124" stroke="#334155" stroke-opacity="0.5" stroke-width="1"/>
+  </g>
+  <g transform="translate(345, 20)">
+    <rect x="0" y="3" width="310" height="142" rx="13" fill="#090f1d"/>
+    <rect x="0" y="0" width="310" height="140" rx="12" fill="#141e30" stroke="#fb923c" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="0" y="0" width="310" height="4" rx="2" fill="#fb923c"/>
+    <rect x="16" y="16" width="84" height="20" rx="5" fill="#0f172a" stroke="#fb923c" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="58" y="29.5" text-anchor="middle" class="font-mono" font-size="9.5" font-weight="800" fill="#fb923c">ENGINE 02</text>
+    <text x="294" y="29.5" text-anchor="end" class="font-mono" font-size="9.5" font-weight="700" fill="#94a3b8">0ms PERCEIVED</text>
+    <text x="16" y="64" class="font-title" font-size="17" font-weight="800" fill="#f8fafc">Zero-Delay 1v1 PvP</text>
+    <text x="16" y="90" class="font-mono" font-size="10.8" fill="#cbd5e1">TCP_NODELAY &amp; perMessageDeflate:false</text>
+    <text x="16" y="110" class="font-mono" font-size="10.8" fill="#94a3b8">Optimistic local HP + live opponent WPM</text>
+    <line x1="16" y1="124" x2="294" y2="124" stroke="#334155" stroke-opacity="0.5" stroke-width="1"/>
+  </g>
+  <g transform="translate(670, 20)">
+    <rect x="0" y="3" width="310" height="142" rx="13" fill="#090f1d"/>
+    <rect x="0" y="0" width="310" height="140" rx="12" fill="#141e30" stroke="#facc15" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="0" y="0" width="310" height="4" rx="2" fill="#facc15"/>
+    <rect x="16" y="16" width="84" height="20" rx="5" fill="#0f172a" stroke="#facc15" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="58" y="29.5" text-anchor="middle" class="font-mono" font-size="9.5" font-weight="800" fill="#facc15">ENGINE 03</text>
+    <text x="294" y="29.5" text-anchor="end" class="font-mono" font-size="9.5" font-weight="700" fill="#94a3b8">2.0x MULTIPLIER</text>
+    <text x="16" y="64" class="font-title" font-size="17" font-weight="800" fill="#f8fafc">FEVER 2X Overdrive</text>
+    <text x="16" y="90" class="font-mono" font-size="10.8" fill="#cbd5e1">20+ combo doubles hit &amp; finisher DMG</text>
+    <text x="16" y="110" class="font-mono" font-size="10.8" fill="#94a3b8">Gold aura, screen shake &amp; crit sparks</text>
+    <line x1="16" y1="124" x2="294" y2="124" stroke="#334155" stroke-opacity="0.5" stroke-width="1"/>
+  </g>
+  <g transform="translate(20, 178)">
+    <rect x="0" y="3" width="310" height="142" rx="13" fill="#090f1d"/>
+    <rect x="0" y="0" width="310" height="140" rx="12" fill="#141e30" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="0" y="0" width="310" height="4" rx="2" fill="#34d399"/>
+    <rect x="16" y="16" width="84" height="20" rx="5" fill="#0f172a" stroke="#34d399" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="58" y="29.5" text-anchor="middle" class="font-mono" font-size="9.5" font-weight="800" fill="#34d399">ENGINE 04</text>
+    <text x="294" y="29.5" text-anchor="end" class="font-mono" font-size="9.5" font-weight="700" fill="#94a3b8">PURE SYNTH API</text>
+    <text x="16" y="64" class="font-title" font-size="17" font-weight="800" fill="#f8fafc">Procedural Web Audio</text>
+    <text x="16" y="90" class="font-mono" font-size="10.8" fill="#cbd5e1">Zero external MP3/WAV audio assets</text>
+    <text x="16" y="110" class="font-mono" font-size="10.8" fill="#94a3b8">Pentatonic chimes + bandpass gunshots</text>
+    <line x1="16" y1="124" x2="294" y2="124" stroke="#334155" stroke-opacity="0.5" stroke-width="1"/>
+  </g>
+  <g transform="translate(345, 178)">
+    <rect x="0" y="3" width="310" height="142" rx="13" fill="#090f1d"/>
+    <rect x="0" y="0" width="310" height="140" rx="12" fill="#141e30" stroke="#fb7185" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="0" y="0" width="310" height="4" rx="2" fill="#fb7185"/>
+    <rect x="16" y="16" width="84" height="20" rx="5" fill="#0f172a" stroke="#fb7185" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="58" y="29.5" text-anchor="middle" class="font-mono" font-size="9.5" font-weight="800" fill="#fb7185">ENGINE 05</text>
+    <text x="294" y="29.5" text-anchor="end" class="font-mono" font-size="9.5" font-weight="700" fill="#94a3b8">EN / TH GUARD</text>
+    <text x="16" y="64" class="font-title" font-size="17" font-weight="800" fill="#f8fafc">Smart Input Guards</text>
+    <text x="16" y="90" class="font-mono" font-size="10.8" fill="#cbd5e1">Thai layout detection via getLayoutMap()</text>
+    <text x="16" y="110" class="font-mono" font-size="10.8" fill="#94a3b8">Caps Lock alert + live QWERTY keymap</text>
+    <line x1="16" y1="124" x2="294" y2="124" stroke="#334155" stroke-opacity="0.5" stroke-width="1"/>
+  </g>
+  <g transform="translate(670, 178)">
+    <rect x="0" y="3" width="310" height="142" rx="13" fill="#090f1d"/>
+    <rect x="0" y="0" width="310" height="140" rx="12" fill="#141e30" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="0" y="0" width="310" height="4" rx="2" fill="#7dd3fc"/>
+    <rect x="16" y="16" width="84" height="20" rx="5" fill="#0f172a" stroke="#7dd3fc" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="58" y="29.5" text-anchor="middle" class="font-mono" font-size="9.5" font-weight="800" fill="#7dd3fc">ENGINE 06</text>
+    <text x="294" y="29.5" text-anchor="end" class="font-mono" font-size="9.5" font-weight="700" fill="#94a3b8">FULL TELEMETRY</text>
+    <text x="16" y="64" class="font-title" font-size="17" font-weight="800" fill="#f8fafc">Monkeytype Analytics</text>
+    <text x="16" y="90" class="font-mono" font-size="10.8" fill="#cbd5e1">500ms sliding-window live WPM curve</text>
+    <text x="16" y="110" class="font-mono" font-size="10.8" fill="#94a3b8">Post-run Net/Raw WPM &amp; CV consistency</text>
+    <line x1="16" y1="124" x2="294" y2="124" stroke="#334155" stroke-opacity="0.5" stroke-width="1"/>
+  </g>
+</svg>

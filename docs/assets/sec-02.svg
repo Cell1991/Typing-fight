@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 50" width="100%" height="100%">
+  <defs>
+    <linearGradient id="secBg_02" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#141e30"/>
+      <stop offset="50%" stop-color="#1c2940"/>
+      <stop offset="100%" stop-color="#131c2e"/>
+    </linearGradient>
+    <linearGradient id="secStroke_02" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#334155" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fb923c" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="48" rx="10" fill="url(#secBg_02)" stroke="url(#secStroke_02)" stroke-width="1.2"/>
+  <rect x="1" y="10" width="4.5" height="30" rx="2.25" fill="#fb923c"/>
+  <rect x="16" y="11" width="36" height="30" rx="6.5" fill="#090f1d"/>
+  <rect x="16" y="9" width="36" height="29" rx="6" fill="#1e2b42" stroke="#fb923c" stroke-width="1.2"/>
+  <text x="34" y="28" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="900" fill="#fb923c">02</text>
+  <text x="66" y="30" font-family="'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#f8fafc" letter-spacing="0.7">VECTOR FIGHTER ROSTER &amp; ENEMY TARGETS</text>
+  <text x="880" y="29" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.2" font-weight="700" fill="#fb923c" letter-spacing="0.4">// 3 ARTICULATED SVG HEROES + 5 AUTOMATON SPRITES</text>
+</svg>

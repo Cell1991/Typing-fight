@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a273e"/>
+      <stop offset="100%" stop-color="#101829"/>
+    </linearGradient>
+    <marker id="mCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="mOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb923c"/>
+    </marker>
+    <marker id="mGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#facc15"/>
+    </marker>
+    <style>
+      .font-title { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+      .font-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes streamR { to { stroke-dashoffset: -28; } }
+      @keyframes streamL { to { stroke-dashoffset: 28; } }
+      .pkt-r { stroke-dasharray: 6 8; animation: streamR 1.2s linear infinite; }
+      .pkt-l { stroke-dasharray: 6 8; animation: streamL 1.2s linear infinite; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="320" rx="16" fill="url(#archBg)" stroke="#334155" stroke-width="1.2"/>
+
+  <g transform="translate(22, 16)">
+    <rect width="956" height="34" rx="8" fill="#0f172a" stroke="#34d399" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="16" y="21" class="font-mono" font-size="10.5" font-weight="800" fill="#34d399">MONOREPO RUNNER // npm run dev → dev.mjs</text>
+    <text x="940" y="21" text-anchor="end" class="font-mono" font-size="10" fill="#94a3b8">spawns apps/web (:5001) + apps/server (:5101) with graceful SIGINT/SIGTERM</text>
+  </g>
+
+  <!-- TIER 1 -->
+  <g transform="translate(22, 70)">
+    <rect width="276" height="228" rx="13" fill="#131c2e" stroke="#38bdf8" stroke-width="1.4"/>
+    <rect width="276" height="4.5" rx="2" fill="#38bdf8"/>
+    <text x="16" y="26" class="font-mono" font-size="9.5" font-weight="800" fill="#38bdf8">PLAYER 1 // apps/web (:5001)</text>
+    <text x="16" y="48" class="font-title" font-size="16" font-weight="800" fill="#f8fafc">Vue 3.5 + TS 6 + Vite 8</text>
+
+    <rect x="14" y="62" width="248" height="34" rx="7" fill="#0f172a" stroke="#1e293b"/>
+    <text x="24" y="83" class="font-mono" font-size="10" fill="#e2e8f0">App.vue • Glide Caret &amp; Queue</text>
+
+    <rect x="14" y="102" width="248" height="34" rx="7" fill="#0f172a" stroke="#1e293b"/>
+    <text x="24" y="123" class="font-mono" font-size="10" fill="#7dd3fc">FighterCharacter + VFX + sound.ts</text>
+
+    <rect x="14" y="142" width="248" height="34" rx="7" fill="#0f172a" stroke="#1e293b"/>
+    <text x="24" y="163" class="font-mono" font-size="10" fill="#fde047">LiveKeymap + LiveTypingGraph</text>
+
+    <rect x="14" y="182" width="248" height="34" rx="7" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="24" y="203" class="font-mono" font-size="10" font-weight="700" fill="#38bdf8">useOnlineMatch.ts (0ms Optimistic)</text>
+  </g>
+
+  <line x1="298" y1="148" x2="356" y2="148" stroke="#38bdf8" stroke-width="2" class="pkt-r" marker-end="url(#mCyan)"/>
+  <text x="327" y="139" text-anchor="middle" class="font-mono" font-size="9" font-weight="700" fill="#7dd3fc">hit</text>
+
+  <line x1="356" y1="214" x2="298" y2="214" stroke="#facc15" stroke-width="2" class="pkt-l" marker-end="url(#mGold)"/>
+  <text x="327" y="230" text-anchor="middle" class="font-mono" font-size="9" font-weight="700" fill="#fde047">opp_hit</text>
+
+  <!-- TIER 2 -->
+  <g transform="translate(362, 70)">
+    <rect width="276" height="228" rx="13" fill="#171f33" stroke="#facc15" stroke-width="1.5"/>
+    <rect width="276" height="4.5" rx="2" fill="#facc15"/>
+    <text x="16" y="26" class="font-mono" font-size="9.5" font-weight="800" fill="#facc15">RELAY SERVER // apps/server (:5101)</text>
+    <text x="16" y="48" class="font-title" font-size="16" font-weight="800" fill="#fef08a">Node.js + ws 8.18 Core</text>
+
+    <rect x="14" y="62" width="248" height="36" rx="7" fill="#0f172a" stroke="#facc15" stroke-opacity="0.45"/>
+    <text x="24" y="78" class="font-mono" font-size="9.5" font-weight="800" fill="#fde047">LOW-LATENCY TCP SOCKET</text>
+    <text x="24" y="92" class="font-mono" font-size="9.5" fill="#cbd5e1">setNoDelay(true) • deflate: false</text>
+
+    <rect x="14" y="106" width="248" height="34" rx="7" fill="#0f172a" stroke="#1e293b"/>
+    <text x="24" y="127" class="font-mono" font-size="10" fill="#e2e8f0">4-Digit Room Map (Lobby/Playing)</text>
+
+    <rect x="14" y="146" width="248" height="34" rx="7" fill="#0f172a" stroke="#1e293b"/>
+    <text x="24" y="167" class="font-mono" font-size="10" fill="#34d399">Shared 180-Word Duel Deck Sync</text>
+
+    <rect x="14" y="186" width="248" height="30" rx="7" fill="#0f172a" stroke="#fb923c" stroke-opacity="0.45"/>
+    <text x="24" y="205" class="font-mono" font-size="9.2" font-weight="700" fill="#fb923c">1500 HP Judge • Clamped [1..180] DMG</text>
+  </g>
+
+  <line x1="638" y1="148" x2="696" y2="148" stroke="#facc15" stroke-width="2" class="pkt-r" marker-end="url(#mGold)"/>
+  <text x="667" y="139" text-anchor="middle" class="font-mono" font-size="9" font-weight="700" fill="#fde047">opp_hit</text>
+
+  <line x1="696" y1="214" x2="638" y2="214" stroke="#fb923c" stroke-width="2" class="pkt-l" marker-end="url(#mOrange)"/>
+  <text x="667" y="230" text-anchor="middle" class="font-mono" font-size="9" font-weight="700" fill="#fed7aa">hit</text>
+
+  <!-- TIER 3 -->
+  <g transform="translate(702, 70)">
+    <rect width="276" height="228" rx="13" fill="#131c2e" stroke="#fb923c" stroke-width="1.4"/>
+    <rect width="276" height="4.5" rx="2" fill="#fb923c"/>
+    <text x="16" y="26" class="font-mono" font-size="9.5" font-weight="800" fill="#fb923c">PLAYER 2 // RIVAL CLIENT</text>
+    <text x="16" y="48" class="font-title" font-size="16" font-weight="800" fill="#f8fafc">Mirrored 1v1 Opponent</text>
+
+    <rect x="14" y="62" width="248" height="34" rx="7" fill="#0f172a" stroke="#1e293b"/>
+    <text x="24" y="83" class="font-mono" font-size="10" fill="#fed7aa">Mirrored FighterCharacter Rig</text>
+
+    <rect x="14" y="102" width="248" height="34" rx="7" fill="#0f172a" stroke="#1e293b"/>
+    <text x="24" y="123" class="font-mono" font-size="10" fill="#e2e8f0">Live Hero Sync (opp_hero)</text>
+
+    <rect x="14" y="142" width="248" height="34" rx="7" fill="#0f172a" stroke="#1e293b"/>
+    <text x="24" y="163" class="font-mono" font-size="10" fill="#fb7185">Incoming Floating DMG + WPM</text>
+
+    <rect x="14" y="182" width="248" height="34" rx="7" fill="#0f172a" stroke="#34d399" stroke-opacity="0.45"/>
+    <text x="24" y="203" class="font-mono" font-size="10" font-weight="700" fill="#34d399">match_over → Instant Rematch</text>
+  </g>
+</svg>
